@@ -1,5 +1,14 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>🔭 I'm currently working on **Azure Cloud Infrastructure Automation, Terraform & CI/CD Pipelines**<br><br>👯 I'm looking to collaborate on **Azure DevOps, Terraform, GitHub Actions & Cloud Infrastructure Projects**<br><br>🤝 I'm looking for help with **Advanced Azure Architecture, Kubernetes & DevSecOps Best Practices**<br><br>🌱 I'm currently learning **Advanced Azure Services, AKS, Infrastructure as Code & Cloud Security**<br><br>💬 Ask me about **Microsoft Azure, Terraform, Azure DevOps, GitHub Actions, CI/CD, Networking & Infrastructure Automation**<br><br>⚡ Fun fact: **I love automating manual infrastructure tasks and turning complex cloud deployments into simple, scalable solutions!
+🔭 I'm currently working on Designing, Implementing & Automating Azure Cloud Infrastructure using Terraform and CI/CD Pipelines
+
+👯 I'm looking to collaborate on Azure Cloud, DevOps Automation, Infrastructure as Code (IaC), DevSecOps & Enterprise Cloud Projects
+
+🤝 I'm experienced in Azure Cloud Architecture, Kubernetes, Terraform, Cloud Networking, Security & DevOps Best Practices
+
+🌱 I'm continuously enhancing my expertise in Cloud-Native Technologies, Azure Architecture, Kubernetes, DevSecOps & Infrastructure Automation
+
+💬 Ask me about Microsoft Azure, Terraform, Azure DevOps, GitHub Actions, CI/CD Pipelines, Azure Networking, RBAC, Infrastructure as Code & Cloud Security
+
+⚡ Fun fact: I turn complex infrastructure requirements into automated, secure, scalable and production-ready cloud solutions!
 
 
 ## 🌐 Socials:
